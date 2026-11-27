@@ -34,9 +34,9 @@
 
 ## Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn Profile URL](YOUR_LINKEDIN_URL)
+- **LinkedIn:** - [Drishti Mehta](https://www.linkedin.com/in/drishti-mehta-8b8801430/)
 - **GitHub:** [drishtimehta26](https://github.com/drishtimehta26)
-- **Email:** [Add your college email address](mailto:YOUR_EMAIL)
+- **Email:** - [2601010158@krmu.edu.in](mailto:2601010158@krmu.edu.in)
 
 ---
 

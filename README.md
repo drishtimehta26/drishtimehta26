@@ -3,7 +3,7 @@
 ## About Me
 
 - B.Tech CSE Student at K.R. Mangalam University, Gurugram
-- Currently learning Python, JavaScript, Linux Shell Scripting, and Git/GitHub workflows.
+- Currently learning Python, JavaScript, and Git/GitHub workflows.
 - Interested in Full-Stack Development, UI/UX Design, and AI/ML.
 - Exploring web development and building projects to improve my technical skills.
 
@@ -12,7 +12,7 @@
 | Category | Technologies |
 |---|---|
 | Languages | Python (Beginner), HTML, CSS, JavaScript (Beginner), Bash |
-| Tools | Git, GitHub, VS Code, Linux Terminal, Figma |
+| Tools | Git, GitHub, VS Code, macOS Terminal, Figma |
 | Concepts | Web Development, File Systems, Git Workflows, REST APIs, Markdown |
 | Design | UI/UX Design, Design Thinking, Prototyping |
 

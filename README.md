@@ -24,6 +24,7 @@
 - Used CSS Flexbox and Grid for layout and responsiveness.
 
 **Repository:** [Personal Portfolio](https://github.com/drishtimehta26/Web-Dev-Assigment3)
+**Live Demo:** [View Portfolio](https://app.netlify.com/projects/web-dev-assigment3/)
 
 ### 2. CSE103 – Programming and GitHub Lab
 - Practised Git and GitHub workflows and version control.

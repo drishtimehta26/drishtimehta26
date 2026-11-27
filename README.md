@@ -18,13 +18,19 @@
 
 ## Featured Projects
 
-- **Web Development Portfolio**
-  - A personal portfolio website created using HTML and CSS.
-  - Showcases my introduction, skills, and projects.
+### 1. Personal Web Development Portfolio
+- Developed a personal portfolio using HTML and CSS.
+- Includes About, Skills, Projects, and Contact sections.
+- Used CSS Flexbox and Grid for layout and responsiveness.
 
-- **CSE103 Lab Projects**
-  - Practical work involving Git/GitHub workflows, API interaction, Python, and Markdown documentation.
+**Repository:** [Personal Portfolio](https://github.com/drishtimehta26/Web-Dev-Assigment3)
 
+### 2. CSE103 – Programming and GitHub Lab
+- Practised Git and GitHub workflows and version control.
+- Worked with Python, API interaction, and JSON data.
+- Created Markdown documentation and practised command-line operations.
+
+**Repository:** [CSE103 Lab Projects](https://github.com/drishtimehta26/cse103-lab-LAB3)
 ## Currently Working On
 
 - Improving my web development skills.
